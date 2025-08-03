@@ -1,0 +1,25 @@
+app:
+  name: "contact-management-api"
+  port: 3000
+
+database:
+  host: "localhost"
+  port: 3306
+  username: "root"
+  password: "root"
+  name: "belajar_vuejs_contact_management"
+
+cors:
+  allowed_origins:
+    - "*"
+  allowed_methods:
+    - "GET"
+    - "POST"
+    - "PUT"
+    - "DELETE"
+    - "PATCH"
+    - "OPTIONS"
+  allowed_headers:
+    - "Content-Type"
+    - "Authorization"
+    - "X-Requested-With"
